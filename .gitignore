@@ -1,0 +1,9 @@
+*.obj
+*.res
+*.pdb
+*.ilk
+*.exp
+*.lib
+build/
+MiniAudioPlayer.exe
+MiniAudioPlayerTests.exe
